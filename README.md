@@ -1,2 +1,2 @@
-👋 Hey, I’m @Jscriptbaba
-🎨 I'm a Design Engineer
+👋 Hey, I’m Joshua
+🎨 I'm an AI Engineer and Design Engineer
